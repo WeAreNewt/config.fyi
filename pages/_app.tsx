@@ -1,7 +1,6 @@
-import "../styles/globals.css";
 import type { AppProps } from "next/app";
 import { useRouter } from "next/router";
-import { useEffect } from "react";
+import { useEffect } from "vue-react3";
 import * as Fathom from "fathom-client";
 
 function MyApp({ Component, pageProps }: AppProps) {
